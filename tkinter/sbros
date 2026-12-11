@@ -1,0 +1,67 @@
+import tkinter as tk
+import datetime as dt
+
+datetime = dt.date.today()
+
+def click():
+    print(f'сегодня {datetime}')
+    label1.config(text='ВЫ НАЖАЛИ НА КНОПКУ!!!!11!1')
+def reset():
+    label1.config(text='привет как твои дела')
+
+window = tk.Tk()
+window.title('привет')
+window.geometry('1000x800')
+window.config(background='indian red')
+hi = tk.Label(window, text='title title привет привет',
+                background='white',
+                foreground='yellow',
+                font=('Cosmic Sans', 26, 'bold'),
+                padx=60,
+                pady=20,
+)
+hi.pack()
+
+name = tk.Label(window, text='мельников ярослав ии 11-9',
+                background='blue',
+                foreground='yellow',
+                font=('Times New Roman', 26, 'bold'),
+                padx=120,
+                pady=15,
+)
+name.pack()
+
+name = tk.Label(window, text='привет привет привет привет привет привет привет привет привет привет',
+                background='red',
+                foreground='blue',
+                font=('Impact', 26, 'bold'),
+                padx=60,
+                pady=77,
+)
+name.pack()
+
+label1 = tk.Label(window, text='привет как твои дела',
+                    background='black',
+                    foreground='red',
+                    padx=60,
+                    pady=50
+)
+label1.pack()
+
+button = tk.Button(window, text='нажать', command=click,
+                    background='black',
+                    foreground='red',
+                    padx=60,
+                    pady=50
+)
+button.pack()
+button2 = tk.Button(window, text='сброс', command=reset,
+                    background='yellow',
+                    foreground='black',
+                    padx=60,
+                    pady=50
+)
+button2.pack()
+window.mainloop()
+
+БРАТАН НАХУЯ ТЫ ПИШЕШЬ ЭТО В МОЕЙ ПАПКЕ 
